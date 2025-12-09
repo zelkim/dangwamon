@@ -1,0 +1,19 @@
+[17:05:39] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[17:05:40] [ServerMain/INFO]: No existing world data, creating new world
+[17:05:41] [ServerMain/INFO]: Loaded 1470 recipes
+[17:05:41] [ServerMain/INFO]: Loaded 1584 advancements
+[17:05:41] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[17:05:41] [Server thread/INFO]: Loading properties
+[17:05:41] [Server thread/INFO]: Default game type: SURVIVAL
+[17:05:41] [Server thread/INFO]: Generating keypair
+[17:05:41] [Server thread/INFO]: Starting Minecraft server on *:25565
+[17:05:41] [Server thread/INFO]: Preparing level "world"
+[17:05:42] [Server thread/INFO]: Selecting global world spawn...
+[17:05:47] [Server thread/INFO]: Loading 0 persistent chunks...
+[17:05:47] [Server thread/INFO]: Preparing spawn area: 100%
+[17:05:47] [Server thread/INFO]: Time elapsed: 5228 ms
+[17:05:47] [Server thread/INFO]: Done (5.722s)! For help, type "help"
+[17:05:47] [Server thread/INFO]: Starting remote control listener
+[17:05:47] [Server thread/INFO]: Thread RCON Listener started
+[17:05:47] [Server thread/INFO]: RCON running on 0.0.0.0:25575
+[17:06:47] [Server thread/INFO]: Server empty for 60 seconds, pausing
